@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillBridge AI — Empowering Careers Through Artificial Intelligence</title>
+<meta name="description" content="SkillBridge AI helps students, graduates, and professionals build resumes, practice interviews, close skill gaps, and land jobs with AI-powered career guidance. Join 20,000+ learners.">
+<meta name="keywords" content="AI career platform, AI resume builder, mock interviews, career roadmap, skill assessment, job readiness, upskilling">
+<link rel="canonical" href="https://www.skillbridgeai.com/">
+
+<!-- Open Graph -->
+<meta property="og:title" content="SkillBridge AI — Empowering Careers Through Artificial Intelligence">
+<meta property="og:description" content="Build your resume, prepare for interviews, learn new skills, and land your dream job with AI-powered guidance.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<script>
+  // Structured data for SEO
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "SkillBridge AI",
+  "description": "AI-powered career platform offering resume building, mock interviews, skill assessments, and personalized career guidance.",
+  "url": "https://www.skillbridgeai.com",
+  "sameAs": ["https://www.linkedin.com/company/skillbridgeai","https://twitter.com/skillbridgeai","https://www.instagram.com/skillbridgeai"]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#161230;
+    --ink-soft:#3A3560;
+    --indigo:#241D52;
+    --violet:#7C5CFC;
+    --violet-deep:#5B3DF0;
+    --blue:#3B6EF5;
+    --paper:#F8F7FC;
+    --paper-alt:#F1EEFB;
+    --line:#E4E0F5;
+    --mint:#22C596;
+    --white:#FFFFFF;
+    --radius-lg:28px;
+    --radius-md:20px;
+    --radius-sm:14px;
+    --shadow-soft:0 20px 60px -25px rgba(36,29,82,0.25);
+    --shadow-card:0 10px 30px -12px rgba(36,29,82,0.18);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
+  }
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    letter-spacing:-0.02em;
+    color:var(--ink);
+    line-height:1.15;
+  }
+  .mono{font-family:'JetBrains Mono',monospace;}
+  a{color:inherit; text-decoration:none;}
+  img,svg{display:block; max-width:100%;}
+  button{font-family:inherit; cursor:pointer;}
+  .wrap{max-width:1240px; margin:0 auto; padding:0 24px;}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'JetBrains Mono',monospace; font-size:12.5px; font-weight:600;
+    letter-spacing:0.08em; text-transform:uppercase; color:var(--violet-deep);
+    background:rgba(124,92,252,0.09); border:1px solid rgba(124,92,252,0.22);
+    padding:7px 14px; border-radius:999px;
+  }
+  .eyebrow::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--violet); box-shadow:0 0 0 4px rgba(124,92,252,0.18);}
+
+  /* Buttons */
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:15px 28px; border-radius:999px; font-weight:600; font-size:15.5px;
+    border:none; transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--blue),var(--violet-deep));
+    color:#fff; box-shadow:0 14px 30px -10px rgba(91,61,240,0.55);
+  }
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 18px 36px -10px rgba(91,61,240,0.65);}
+  .btn-ghost{
+    background:#fff; color:var(--ink); border:1.5px solid var(--line);
+  }
+  .btn-ghost:hover{border-color:var(--violet); color:var(--violet-deep); transform:translateY(-2px);}
+  .btn-dark{ background:var(--indigo); color:#fff; }
+  .btn-dark:hover{ transform:translateY(-2px); background:var(--ink);}
+  .btn-block{width:100%;}
+  .btn-sm{padding:10px 18px; font-size:14px;}
+
+  /* Nav */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(248,247,252,0.82); backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 24px;}
+  .logo{display:flex; align-items:center; gap:10px; font-family:'Space Grotesk'; font-weight:700; font-size:20px;}
+  .logo-mark{
+    width:36px; height:36px; border-radius:11px;
+    background:linear-gradient(135deg,var(--blue),var(--violet));
+    position:relative; flex-shrink:0;
+  }
+  .logo-mark::before,.logo-mark::after{
+    content:""; position:absolute; background:#fff; border-radius:2px;
+  }
+  .logo-mark::before{ width:14px; height:3px; top:11px; left:5px; transform:rotate(-28deg); }
+  .logo-mark::after{ width:14px; height:3px; bottom:11px; right:5px; transform:rotate(-28deg); }
+  .nav-links{display:flex; align-items:center; gap:32px; font-size:15px; font-weight:500;}
+  .nav-links a{color:var(--ink-soft); transition:color .2s;}
+  .nav-links a:hover{color:var(--violet-deep);}
+  .nav-cta{display:flex; align-items:center; gap:14px;}
+  .burger{display:none; flex-direction:column; gap:5px; background:none; border:none; padding:6px;}
+  .burger span{width:24px; height:2px; background:var(--ink); border-radius:2px; transition:all .3s;}
+  .mobile-menu{
+    display:none; flex-direction:column; gap:2px; background:#fff; border-top:1px solid var(--line);
+    padding:12px 24px 20px;
+  }
+  .mobile-menu a{padding:12px 4px; border-bottom:1px solid var(--line); color:var(--ink-soft); font-weight:500;}
+  .mobile-menu.open{display:flex;}
+
+  section{position:relative;}
+  .section-pad{padding:110px 0;}
+  @media (max-width:768px){ .section-pad{padding:72px 0;} }
+  .section-head{max-width:640px; margin-bottom:56px;}
+  .section-head h2{font-size:clamp(30px,4vw,44px); margin-top:16px;}
+  .section-head p{color:var(--ink-soft); font-size:17px; margin-top:16px;}
+  .center{text-align:center; margin-left:auto; margin-right:auto;}
+
+  /* HERO */
+  .hero{
+    position:relative; overflow:hidden;
+    background:radial-gradient(1200px 600px at 15% -10%, rgba(124,92,252,0.16), transparent 60%),
+               radial-gradient(900px 500px at 100% 0%, rgba(59,110,245,0.14), transparent 55%),
+               var(--paper);
+    padding:76px 0 40px;
+  }
+  .hero-grid{display:grid; grid-template-columns:1.05fr 0.95fr; gap:56px; align-items:center;}
+  @media (max-width:980px){ .hero-grid{grid-template-columns:1fr; gap:48px;} }
+  .hero h1{font-size:clamp(38px,5.2vw,62px); margin-top:22px;}
+  .hero h1 .grad{
+    background:linear-gradient(100deg,var(--violet-deep),var(--blue));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero p.lead{font-size:18px; color:var(--ink-soft); margin-top:22px; max-width:520px;}
+  .hero-actions{display:flex; gap:16px; margin-top:34px; flex-wrap:wrap;}
+  .trust-badge{
+    display:inline-flex; align-items:center; gap:10px; margin-top:38px;
+    background:#fff; border:1px solid var(--line); border-radius:999px; padding:8px 18px 8px 8px;
+    box-shadow:var(--shadow-card); font-size:13.5px; font-weight:600; color:var(--ink-soft);
+  }
+  .avatar-stack{display:flex;}
+  .avatar-stack span{
+    width:28px; height:28px; border-radius:50%; border:2px solid #fff; margin-left:-8px;
+    background:linear-gradient(135deg,var(--violet),var(--blue)); display:block;
+  }
+  .avatar-stack span:first-child{margin-left:0;}
+
+  /* Bridge visual */
+  .bridge-visual{position:relative; height:440px;}
+  .bridge-card{
+    position:absolute; background:#fff; border-radius:var(--radius-md); box-shadow:var(--shadow-soft);
+    border:1px solid var(--line); padding:16px 18px;
+  }
+  .bridge-panel{
+    position:absolute; inset:0; border-radius:32px; overflow:hidden;
+    background:linear-gradient(160deg,#241D52 0%, #3B2E8F 55%, #5B3DF0 100%);
+  }
+  .bridge-panel svg{position:absolute; inset:0; width:100%; height:100%;}
+  .node-pulse{ animation:pulse 2.6s ease-in-out infinite; }
+  @keyframes pulse{ 0%,100%{opacity:.55; r:5;} 50%{opacity:1; r:7;} }
+  .float-card{ animation:floaty 5s ease-in-out infinite; }
+  @keyframes floaty{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-10px);} }
+  .card-skill{ top:8%; left:-6%; }
+  .card-score{ bottom:10%; right:-8%; }
+  .card-tag{ top:44%; right:2%; }
+  @media (max-width:980px){ .bridge-visual{height:380px; margin:0 4px;} .card-skill,.card-score,.card-tag{position:absolute;} .card-skill{left:0;} .card-score{right:0;} }
+  @media (max-width:560px){ .bridge-visual{height:340px;} .bridge-card{padding:10px 12px; font-size:12px;} }
+
+  .stat-strip{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:0;
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius-md);
+    box-shadow:var(--shadow-card); margin-top:64px; overflow:hidden;
+  }
+  .stat-strip div{ padding:28px 20px; text-align:center; border-right:1px solid var(--line); }
+  .stat-strip div:last-child{border-right:none;}
+  .stat-num{font-family:'Space Grotesk'; font-size:clamp(24px,3vw,34px); font-weight:700; color:var(--indigo);}
+  .stat-label{font-size:13px; color:var(--ink-soft); margin-top:4px; font-weight:500;}
+  @media (max-width:768px){ .stat-strip{grid-template-columns:repeat(2,1fr);} .stat-strip div:nth-child(2){border-right:none;} .stat-strip div:nth-child(1),.stat-strip div:nth-child(2){border-bottom:1px solid var(--line);} }
+
+  /* Cards general */
+  .card{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius-md);
+    box-shadow:var(--shadow-card); transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  .card:hover{ transform:translateY(-6px); box-shadow:0 24px 50px -20px rgba(36,29,82,0.28); border-color:rgba(124,92,252,0.35); }
+  .icon-tile{
+    width:52px; height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(135deg,rgba(59,110,245,0.14),rgba(124,92,252,0.18));
+    color:var(--violet-deep); flex-shrink:0;
+  }
+  .icon-tile svg{width:26px; height:26px;}
+
+  /* grid helpers */
+  .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
+  .grid-2{display:grid; grid-template-columns:repeat(2,1fr); gap:28px;}
+  .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .grid-6{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  @media (max-width:980px){ .grid-3,.grid-6{grid-template-columns:repeat(2,1fr);} .grid-4{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:640px){ .grid-3,.grid-2,.grid-4,.grid-6{grid-template-columns:1fr;} }
+
+  .feature-card{padding:30px;}
+  .feature-card h3{font-size:19px; margin-top:18px;}
+  .feature-card p{font-size:14.5px; color:var(--ink-soft); margin-top:8px;}
+
+  /* About */
+  .about-section{background:var(--paper-alt);}
+  .about-grid{display:grid; grid-template-columns:0.95fr 1.05fr; gap:64px; align-items:start;}
+  @media (max-width:940px){ .about-grid{grid-template-columns:1fr;} }
+  .value-row{display:flex; gap:16px; padding:18px 0; border-top:1px solid var(--line);}
+  .value-row:last-child{border-bottom:1px solid var(--line);}
+  .value-num{font-family:'JetBrains Mono'; font-size:13px; color:var(--violet-deep); font-weight:600; padding-top:3px;}
+  .value-row h4{font-size:16.5px;}
+  .value-row p{font-size:14px; color:var(--ink-soft); margin-top:4px;}
+  .about-panel{
+    background:var(--indigo); border-radius:var(--radius-lg); padding:36px; color:#fff;
+  }
+  .about-panel h3{color:#fff; font-size:22px;}
+  .about-panel p{color:rgba(255,255,255,0.72); margin-top:12px; font-size:15px;}
+  .diff-list{margin-top:22px; display:flex; flex-direction:column; gap:14px;}
+  .diff-list li{display:flex; gap:12px; align-items:flex-start; list-style:none; font-size:14.5px; color:rgba(255,255,255,0.9);}
+  .diff-list svg{flex-shrink:0; margin-top:2px; color:var(--mint);}
+
+  /* Services */
+  .service-card{padding:28px; display:flex; flex-direction:column; gap:14px;}
+  .service-num{font-family:'JetBrains Mono'; font-size:12px; color:var(--ink-soft); opacity:.6;}
+
+  /* How it works - bridge stations */
+  .steps-track{position:relative; margin-top:20px;}
+  .steps-line{
+    position:absolute; top:26px; left:0; right:0; height:2px;
+    background:repeating-linear-gradient(90deg, var(--line) 0 8px, transparent 8px 16px);
+  }
+  @media (max-width:900px){ .steps-line{display:none;} }
+  .steps-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px; position:relative;}
+  @media (max-width:900px){ .steps-grid{grid-template-columns:1fr; gap:18px;} }
+  .step-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius-md); padding:26px; box-shadow:var(--shadow-card);}
+  .step-dot{
+    width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(135deg,var(--blue),var(--violet-deep)); color:#fff; font-family:'Space Grotesk'; font-weight:700;
+    box-shadow:0 10px 20px -8px rgba(91,61,240,0.5); margin-bottom:16px; position:relative; z-index:2;
+  }
+  .step-card h3{font-size:17.5px;}
+  .step-card p{font-size:14px; color:var(--ink-soft); margin-top:8px;}
+
+  /* Why choose */
+  .why-card{padding:28px; text-align:left;}
+
+  /* Success stories */
+  .success-section{background:var(--indigo); color:#fff;}
+  .success-section .section-head h2{color:#fff;}
+  .success-section .section-head p{color:rgba(255,255,255,0.68);}
+  .metric-row{display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:56px;}
+  @media (max-width:768px){ .metric-row{grid-template-columns:1fr; gap:18px;} }
+  .metric-box{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:var(--radius-md);
+    padding:30px; text-align:center;
+  }
+  .metric-box .num{font-family:'Space Grotesk'; font-size:40px; font-weight:700; background:linear-gradient(100deg,#9AB4FF,#C6B4FF); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .metric-box .lbl{margin-top:6px; color:rgba(255,255,255,0.72); font-size:14.5px;}
+  .testi-card{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:var(--radius-md);
+    padding:28px; display:flex; flex-direction:column; gap:16px;
+  }
+  .stars{color:#FFC857; font-size:14px; letter-spacing:2px;}
+  .testi-card p.quote{font-size:15px; color:rgba(255,255,255,0.9);}
+  .testi-person{display:flex; align-items:center; gap:12px;}
+  .testi-avatar{width:42px; height:42px; border-radius:50%; background:linear-gradient(135deg,var(--blue),var(--violet)); flex-shrink:0;}
+  .testi-person strong{font-size:14.5px; display:block;}
+  .testi-person span{font-size:12.5px; color:rgba(255,255,255,0.6);}
+
+  /* Pricing */
+  .price-toggle{display:flex; align-items:center; justify-content:center; gap:14px; margin:8px 0 44px;}
+  .toggle-pill{ position:relative; width:56px; height:30px; background:var(--line); border-radius:999px; border:none; }
+  .toggle-pill::after{ content:""; position:absolute; top:3px; left:3px; width:24px; height:24px; border-radius:50%; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,0.2); transition:transform .25s; }
+  .toggle-pill.on{ background:linear-gradient(135deg,var(--blue),var(--violet-deep)); }
+  .toggle-pill.on::after{ transform:translateX(26px); }
+  .price-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; align-items:stretch;}
+  @media (max-width:900px){ .price-grid{grid-template-columns:1fr; max-width:420px; margin:0 auto;} }
+  .price-card{ padding:34px 30px; display:flex; flex-direction:column; }
+  .price-card.featured{
+    background:linear-gradient(165deg,var(--indigo),#3B2E8F); color:#fff; border:none;
+    transform:scale(1.04); box-shadow:0 30px 60px -20px rgba(36,29,82,0.5);
+  }
+  .price-card.featured:hover{ transform:scale(1.04) translateY(-6px); }
+  .price-card .badge-pop{
+    align-self:flex-start; background:rgba(255,255,255,0.15); color:#fff; font-size:11.5px; font-weight:700;
+    padding:5px 12px; border-radius:999px; margin-bottom:14px; letter-spacing:.04em;
+  }
+  .plan-price{font-family:'Space Grotesk'; font-size:42px; font-weight:700; margin-top:6px;}
+  .plan-price span{font-size:15px; font-weight:500; opacity:.65;}
+  .plan-desc{color:var(--ink-soft); font-size:14px; margin-top:8px; min-height:38px;}
+  .price-card.featured .plan-desc{color:rgba(255,255,255,0.72);}
+  .plan-features{margin:26px 0; display:flex; flex-direction:column; gap:13px; flex-grow:1;}
+  .plan-features li{display:flex; gap:10px; align-items:flex-start; list-style:none; font-size:14.5px;}
+  .plan-features svg{flex-shrink:0; margin-top:3px; color:var(--mint);}
+  .price-card.featured .plan-features svg{color:#8CF5CE;}
+
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%; background:none; border:none; text-align:left; padding:22px 4px;
+    display:flex; justify-content:space-between; align-items:center; gap:16px;
+    font-family:'Space Grotesk'; font-size:16.5px; font-weight:600; color:var(--ink);
+  }
+  .faq-q .plus{ width:24px; height:24px; flex-shrink:0; position:relative; }
+  .faq-q .plus::before,.faq-q .plus::after{ content:""; position:absolute; background:var(--violet-deep); border-radius:2px; transition:transform .3s; }
+  .faq-q .plus::before{ width:14px; height:2px; top:11px; left:5px; }
+  .faq-q .plus::after{ width:2px; height:14px; top:5px; left:11px; }
+  .faq-item.open .faq-q .plus::after{ transform:rotate(90deg); opacity:0;}
+  .faq-a{ max-height:0; overflow:hidden; transition:max-height .35s ease; }
+  .faq-a p{ padding:0 4px 22px; color:var(--ink-soft); font-size:14.5px; max-width:760px; }
+
+  /* Blog */
+  .blog-card{overflow:hidden; display:flex; flex-direction:column;}
+  .blog-thumb{height:170px; background:linear-gradient(135deg,var(--blue),var(--violet-deep)); position:relative; overflow:hidden;}
+  .blog-thumb svg{position:absolute; opacity:.5;}
+  .blog-body{padding:24px;}
+  .blog-tag{font-family:'JetBrains Mono'; font-size:11.5px; color:var(--violet-deep); font-weight:600; text-transform:uppercase; letter-spacing:.05em;}
+  .blog-body h3{font-size:17.5px; margin-top:10px;}
+  .blog-body p{font-size:14px; color:var(--ink-soft); margin-top:8px;}
+  .blog-meta{display:flex; gap:12px; margin-top:16px; font-size:12.5px; color:var(--ink-soft);}
+
+  /* CTA */
+  .cta-band{
+    background:linear-gradient(120deg,var(--indigo) 0%, #3B2E8F 50%, var(--violet-deep) 100%);
+    border-radius:var(--radius-lg); padding:64px 48px; text-align:center; color:#fff; position:relative; overflow:hidden;
+  }
+  .cta-band h2{color:#fff; font-size:clamp(28px,4vw,40px);}
+  .cta-band p{color:rgba(255,255,255,0.75); margin-top:14px; max-width:520px; margin-left:auto; margin-right:auto;}
+  .cta-band .btn-primary{background:#fff; color:var(--indigo); box-shadow:0 14px 30px -10px rgba(0,0,0,0.35); margin-top:28px;}
+  .cta-band .btn-primary:hover{ background:#F1EEFB; }
+
+  /* Contact */
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start;}
+  @media (max-width:900px){ .contact-grid{grid-template-columns:1fr;} }
+  .contact-info-item{display:flex; gap:16px; padding:18px 0; border-top:1px solid var(--line);}
+  .contact-info-item:last-child{border-bottom:1px solid var(--line);}
+  .contact-info-item h4{font-size:15.5px;}
+  .contact-info-item p{font-size:14px; color:var(--ink-soft); margin-top:3px;}
+  .form-field{margin-bottom:18px;}
+  .form-field label{display:block; font-size:13.5px; font-weight:600; margin-bottom:7px; color:var(--ink-soft);}
+  .form-field input, .form-field textarea, .form-field select{
+    width:100%; border:1.5px solid var(--line); border-radius:12px; padding:13px 15px; font-family:inherit;
+    font-size:14.5px; background:#fff; transition:border-color .2s;
+  }
+  .form-field input:focus, .form-field textarea:focus, .form-field select:focus{ outline:none; border-color:var(--violet); }
+  .map-placeholder{
+    margin-top:28px; height:220px; border-radius:var(--radius-md); border:1px solid var(--line);
+    background:
+      linear-gradient(rgba(59,110,245,0.06),rgba(59,110,245,0.06)),
+      repeating-linear-gradient(0deg, transparent, transparent 23px, rgba(36,29,82,0.06) 23px, rgba(36,29,82,0.06) 24px),
+      repeating-linear-gradient(90deg, transparent, transparent 23px, rgba(36,29,82,0.06) 23px, rgba(36,29,82,0.06) 24px);
+    display:flex; align-items:center; justify-content:center; flex-direction:column; gap:8px; color:var(--ink-soft); font-size:13.5px;
+  }
+  .social-row{display:flex; gap:12px; margin-top:22px;}
+  .social-row a{
+    width:40px; height:40px; border-radius:50%; border:1.5px solid var(--line); display:flex; align-items:center; justify-content:center;
+    color:var(--ink-soft); transition:all .2s;
+  }
+  .social-row a:hover{ background:var(--violet-deep); border-color:var(--violet-deep); color:#fff; transform:translateY(-3px); }
+
+  /* Footer */
+  footer{ background:var(--ink); color:rgba(255,255,255,0.62); padding:72px 0 28px; }
+  .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:40px; padding-bottom:48px; border-bottom:1px solid rgba(255,255,255,0.1);}
+  @media (max-width:900px){ .footer-grid{grid-template-columns:1fr 1fr; row-gap:32px;} }
+  @media (max-width:560px){ .footer-grid{grid-template-columns:1fr;} }
+  .footer-grid h5{color:#fff; font-family:'Space Grotesk'; font-size:14.5px; margin-bottom:16px; letter-spacing:.02em;}
+  .footer-grid ul{list-style:none; display:flex; flex-direction:column; gap:11px;}
+  .footer-grid a{font-size:14px; transition:color .2s;}
+  .footer-grid a:hover{color:#fff;}
+  .footer-logo p{margin-top:14px; font-size:14px; max-width:280px; color:rgba(255,255,255,0.55);}
+  .newsletter-row{display:flex; gap:8px; margin-top:16px;}
+  .newsletter-row input{
+    flex:1; min-width:0; padding:11px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.15);
+    background:rgba(255,255,255,0.06); color:#fff; font-size:13.5px;
+  }
+  .newsletter-row input::placeholder{color:rgba(255,255,255,0.4);}
+  .newsletter-row button{
+    padding:11px 18px; border-radius:10px; border:none; background:linear-gradient(135deg,var(--blue),var(--violet-deep));
+    color:#fff; font-weight:600; font-size:13.5px; flex-shrink:0;
+  }
+  .footer-bottom{display:flex; justify-content:space-between; align-items:center; padding-top:24px; font-size:13px; flex-wrap:wrap; gap:12px;}
+
+  /* reveal animation */
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  .back-top{
+    position:fixed; bottom:26px; right:26px; width:46px; height:46px; border-radius:50%;
+    background:var(--indigo); color:#fff; display:flex; align-items:center; justify-content:center;
+    box-shadow:0 12px 24px -8px rgba(36,29,82,0.5); border:none; opacity:0; pointer-events:none; transition:opacity .3s, transform .3s;
+    z-index:90;
+  }
+  .back-top.show{opacity:1; pointer-events:auto;}
+  .back-top:hover{ transform:translateY(-3px); }
+
+  @media (max-width:900px){
+    .nav-links{display:none;}
+    .nav-cta .btn-ghost{display:none;}
+    .burger{display:flex;}
+  }
+  @media (max-width:640px){
+    .about-panel{padding:26px;}
+    .cta-band{padding:44px 24px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <nav class="nav wrap">
+    <a href="#home" class="logo"><span class="logo-mark"></span>SkillBridge <span style="color:var(--violet-deep)">AI</span></a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#stories">Success Stories</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-ghost btn-sm">Sign In</a>
+      <a href="#pricing" class="btn btn-primary btn-sm">Get Started</a>
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#stories">Success Stories</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="#pricing" class="btn btn-primary" style="margin-top:14px;">Get Started</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">AI Career Platform</span>
+        <h1>Empowering Careers Through <span class="grad">Artificial Intelligence</span></h1>
+        <p class="lead">Build your resume, prepare for interviews, learn new skills, and achieve your dream career with AI-powered guidance — built for students, graduates, and professionals.</p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">Get Started</a>
+          <a href="#about" class="btn btn-ghost">Learn More</a>
+        </div>
+        <div class="trust-badge">
+          <div class="avatar-stack"><span></span><span></span><span></span><span></span></div>
+          Trusted by 20,000+ students &amp; job seekers
+        </div>
+      </div>
+
+      <div class="bridge-visual reveal">
+        <div class="bridge-panel">
+          <svg viewBox="0 0 480 440" fill="none">
+            <defs>
+              <linearGradient id="pathGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#9AB4FF"/>
+                <stop offset="100%" stop-color="#C6B4FF"/>
+              </linearGradient>
+            </defs>
+            <path d="M40 360 C 140 300, 180 200, 260 160 S 400 90, 440 60" stroke="url(#pathGrad)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.85"/>
+            <circle class="node-pulse" cx="40" cy="360" r="6" fill="#9AB4FF"/>
+            <circle class="node-pulse" cx="150" cy="280" r="6" fill="#B7A6FF" style="animation-delay:.3s"/>
+            <circle class="node-pulse" cx="250" cy="170" r="6" fill="#C6B4FF" style="animation-delay:.6s"/>
+            <circle class="node-pulse" cx="350" cy="110" r="6" fill="#D8C9FF" style="animation-delay:.9s"/>
+            <circle cx="440" cy="60" r="9" fill="#fff"/>
+            <circle cx="440" cy="60" r="16" stroke="#fff" stroke-opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="bridge-card float-card card-skill" style="width:168px;">
+          <div style="font-family:'JetBrains Mono'; font-size:11px; color:var(--ink-soft); font-weight:600;">SKILL MATCH</div>
+          <div style="font-family:'Space Grotesk'; font-size:22px; font-weight:700; margin-top:4px;">92%</div>
+          <div style="height:6px; background:var(--paper-alt); border-radius:4px; margin-top:8px; overflow:hidden;">
+            <div style="width:92%; height:100%; background:linear-gradient(90deg,var(--blue),var(--violet));"></div>
+          </div>
+        </div>
+        <div class="bridge-card float-card card-score" style="width:150px; animation-delay:1s;">
+          <div style="font-family:'JetBrains Mono'; font-size:11px; color:var(--ink-soft); font-weight:600;">RESUME SCORE</div>
+          <div style="font-family:'Space Grotesk'; font-size:22px; font-weight:700; margin-top:4px; color:var(--mint);">A+</div>
+        </div>
+        <div class="bridge-card float-card card-tag" style="width:150px; animation-delay:1.6s;">
+          <div style="font-size:12.5px; font-weight:600;">🎯 Interview Ready</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stat-strip reveal">
+      <div><div class="stat-num" data-count="20000">0</div><div class="stat-label">Active Learners</div></div>
+      <div><div class="stat-num" data-count="500">0</div><div class="stat-label">Hiring Partners</div></div>
+      <div><div class="stat-num" data-count="95">0</div><div class="stat-label">% Satisfaction</div></div>
+      <div><div class="stat-num" data-count="120">0</div><div class="stat-label">Career Paths Covered</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURE HIGHLIGHTS ============ -->
+<section class="section-pad" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What You Get</span>
+      <h2>Everything you need to get career-ready</h2>
+      <p>Six AI-powered tools that work together to take you from "where I am" to "where I want to be."</p>
+    </div>
+    <div class="grid-3">
+      <div class="card feature-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6M9 16h6M9 8h3M8 4h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/></svg></div>
+        <h3>AI Resume Builder</h3>
+        <p>Generate a polished, recruiter-ready resume in minutes with smart phrasing suggestions tailored to your target role.</p>
+      </div>
+      <div class="card feature-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 10h8M8 14h5M21 12a9 9 0 1 1-4.2-7.6L21 3l-1 4.6A8.96 8.96 0 0 1 21 12Z"/></svg></div>
+        <h3>Mock Interviews</h3>
+        <p>Practice with a realistic AI interviewer, get instant feedback on tone, clarity, and content, and walk in prepared.</p>
+      </div>
+      <div class="card feature-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+        <h3>Career Roadmaps</h3>
+        <p>Get a personalized, step-by-step path to your target role, updated as your skills and interests evolve.</p>
+      </div>
+      <div class="card feature-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3>Skill Assessment</h3>
+        <p>Take adaptive assessments that pinpoint exactly which skills are holding you back from your next opportunity.</p>
+      </div>
+      <div class="card feature-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M4 7l8-4 8 4M4 7v10l8 4 8-4V7"/></svg></div>
+        <h3>Personalized Learning</h3>
+        <p>Follow curated micro-courses and projects chosen by AI to close your specific skill gaps, not generic ones.</p>
+      </div>
+      <div class="card feature-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2m18 0v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8m18 0H3m6 4h6"/></svg></div>
+        <h3>Job Recommendations</h3>
+        <p>Receive daily-matched openings from our hiring partners, ranked by how well your profile fits each role.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section-pad about-section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow reveal">About Us</span>
+        <h2 class="reveal" style="font-size:clamp(28px,3.6vw,38px); margin-top:16px;">Built by people who've sat on both sides of the hiring table</h2>
+        <p class="reveal" style="color:var(--ink-soft); margin-top:18px; font-size:15.5px;">SkillBridge AI started in 2021 when a small team of career coaches, engineers, and recruiters kept noticing the same gap: talented people were being filtered out by systems they didn't understand, while companies struggled to find candidates who were actually ready for the role. We set out to close that gap with AI — not to replace human judgment, but to prepare people to walk into any room, or any interview, ready.</p>
+
+        <div style="margin-top:28px;">
+          <div class="value-row reveal">
+            <div class="value-num">01</div>
+            <div><h4>Our Mission</h4><p>Make world-class career guidance accessible to every student and job seeker, regardless of background or budget.</p></div>
+          </div>
+          <div class="value-row reveal">
+            <div class="value-num">02</div>
+            <div><h4>Our Vision</h4><p>A world where career growth is guided by data and opportunity, not gatekeeping and guesswork.</p></div>
+          </div>
+          <div class="value-row reveal">
+            <div class="value-num">03</div>
+            <div><h4>Our Values</h4><p>Radical clarity, evidence over opinion, and genuine care for the person on the other end of the screen.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-panel reveal">
+        <span class="eyebrow" style="background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.2); color:#C9BEFF;">Why We're Different</span>
+        <h3 style="margin-top:16px;">Not just another course library</h3>
+        <p>Most platforms hand you generic content and hope it sticks. SkillBridge AI builds a live profile of your skills and goals, then adapts everything — resume, roadmap, and practice — around it.</p>
+        <ul class="diff-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>One AI profile that powers every tool on the platform, so nothing is generic</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Feedback grounded in real hiring data from 500+ partner companies</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Human career counselors available whenever AI isn't enough</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Built for outcomes — job placement, not just course completion</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section-pad" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Our Services</span>
+      <h2>A complete toolkit for every stage of your job search</h2>
+      <p>From your first resume draft to your first day on the job — pick what you need, when you need it.</p>
+    </div>
+    <div class="grid-4">
+      <div class="card service-card reveal">
+        <div class="service-num">01</div>
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM9 9h6M9 13h6M9 17h3"/></svg></div>
+        <h3 style="font-size:17px;">AI Resume Builder</h3>
+        <p style="font-size:14px; color:var(--ink-soft);">Craft a polished, keyword-optimized resume with AI-guided writing prompts.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-num">02</div>
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 12 2 2 4-4M12 3l8 4v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V7l8-4Z"/></svg></div>
+        <h3 style="font-size:17px;">ATS Resume Checker</h3>
+        <p style="font-size:14px; color:var(--ink-soft);">Scan your resume against real applicant-tracking rules before you hit apply.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-num">03</div>
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0V5a4 4 0 0 1 4-4ZM19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></div>
+        <h3 style="font-size:17px;">AI Mock Interviews</h3>
+        <p style="font-size:14px; color:var(--ink-soft);">Rehearse role-specific interviews and get scored feedback in real time.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-num">04</div>
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3 style="font-size:17px;">Career Counseling</h3>
+        <p style="font-size:14px; color:var(--ink-soft);">Book 1:1 sessions with certified counselors when you need a human perspective.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-num">05</div>
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15Z"/></svg></div>
+        <h3 style="font-size:17px;">Personalized Learning Paths</h3>
+        <p style="font-size:14px; color:var(--ink-soft);">Follow a curriculum built specifically around your role, industry, and gaps.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-num">06</div>
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-6l-2 3h-4l-2-3H2M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11Z"/></svg></div>
+        <h3 style="font-size:17px;">Internship Guidance</h3>
+        <p style="font-size:14px; color:var(--ink-soft);">Find and prepare for internships that actually convert into full-time offers.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-num">07</div>
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3 style="font-size:17px;">Skill Gap Analysis</h3>
+        <p style="font-size:14px; color:var(--ink-soft);">See exactly which skills separate you from your target job, ranked by impact.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-num">08</div>
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18M9 17V9m4 8V5m4 12v-6"/></svg></div>
+        <h3 style="font-size:17px;">Job Readiness Dashboard</h3>
+        <p style="font-size:14px; color:var(--ink-soft);">Track every metric that matters — resume score, mock interview grades, and more — in one place.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section-pad" style="background:var(--paper-alt);" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The Process</span>
+      <h2>Your path to job-ready, in four stages</h2>
+      <p>The same four stations every learner crosses on the way to their next offer.</p>
+    </div>
+    <div class="steps-track">
+      <div class="steps-line"></div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-dot">1</div>
+          <h3>Create Account</h3>
+          <p>Sign up in under two minutes and tell us your target role, industry, and timeline.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-dot">2</div>
+          <h3>Analyze Skills</h3>
+          <p>Take an adaptive assessment so our AI can map exactly where you stand today.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-dot">3</div>
+          <h3>Learn with AI</h3>
+          <p>Follow a personalized roadmap of courses, projects, and mock interviews.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-dot">4</div>
+          <h3>Get Career Ready</h3>
+          <p>Apply with a recruiter-ready resume and get matched to real openings.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="section-pad" id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>Six reasons learners stay with SkillBridge AI</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card why-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 11-14h-7l1-6Z"/></svg></div>
+        <h3 style="font-size:17px; margin-top:16px;">AI Powered</h3>
+        <p style="font-size:14px; color:var(--ink-soft); margin-top:8px;">Every recommendation is grounded in your live skill and goal data, not guesswork.</p>
+      </div>
+      <div class="card why-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3 style="font-size:17px; margin-top:16px;">Expert Guidance</h3>
+        <p style="font-size:14px; color:var(--ink-soft); margin-top:8px;">Certified career counselors are one click away when you need a human touch.</p>
+      </div>
+      <div class="card why-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 11-14h-7l1-6Z"/></svg></div>
+        <h3 style="font-size:17px; margin-top:16px;">Fast Learning</h3>
+        <p style="font-size:14px; color:var(--ink-soft); margin-top:8px;">Bite-sized, adaptive lessons mean you close skill gaps in weeks, not semesters.</p>
+      </div>
+      <div class="card why-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h3 style="font-size:17px; margin-top:16px;">Personalized Recommendations</h3>
+        <p style="font-size:14px; color:var(--ink-soft); margin-top:8px;">No two roadmaps are the same — everything is built around your profile.</p>
+      </div>
+      <div class="card why-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-6l-2 3h-4l-2-3H2"/></svg></div>
+        <h3 style="font-size:17px; margin-top:16px;">Industry Ready</h3>
+        <p style="font-size:14px; color:var(--ink-soft); margin-top:8px;">Content and assessments are built with input from 500+ hiring partners.</p>
+      </div>
+      <div class="card why-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg></div>
+        <h3 style="font-size:17px; margin-top:16px;">Secure Platform</h3>
+        <p style="font-size:14px; color:var(--ink-soft); margin-top:8px;">Your data is encrypted end-to-end and never sold to third parties.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SUCCESS STORIES ============ -->
+<section class="section-pad success-section" id="stories">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" style="background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.2); color:#C9BEFF;">Success Stories</span>
+      <h2>Real learners, real offers</h2>
+      <p>A growing community that's turning AI guidance into job offers, every week.</p>
+    </div>
+
+    <div class="metric-row">
+      <div class="metric-box reveal"><div class="num">95%</div><div class="lbl">Learner satisfaction rate</div></div>
+      <div class="metric-box reveal"><div class="num">20,000+</div><div class="lbl">Learners on the platform</div></div>
+      <div class="metric-box reveal"><div class="num">500+</div><div class="lbl">Hiring partners</div></div>
+    </div>
+
+    <div class="grid-3">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"The mock interview feedback caught filler words I didn't even know I used. Three weeks later I had two offers."</p>
+        <div class="testi-person"><div class="testi-avatar"></div><div><strong>Ananya R.</strong><span>Final-year CS student</span></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"My ATS score went from 54 to 91. Recruiters started replying within days instead of weeks."</p>
+        <div class="testi-person"><div class="testi-avatar"></div><div><strong>Marcus T.</strong><span>Marketing graduate</span></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"The skill gap analysis was blunt in a good way — it told me exactly what to learn instead of everything I could learn."</p>
+        <div class="testi-person"><div class="testi-avatar"></div><div><strong>Priya S.</strong><span>Career switcher, ex-teacher</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section-pad" id="pricing">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Pricing</span>
+      <h2>Plans that grow with your job search</h2>
+      <p>Start free. Upgrade only when you need more firepower.</p>
+    </div>
+
+    <div class="price-toggle">
+      <span class="mono" style="font-size:13px; font-weight:600;" id="labelMonthly">Monthly</span>
+      <button class="toggle-pill" id="priceToggle" aria-label="Toggle yearly pricing"></button>
+      <span class="mono" style="font-size:13px; font-weight:600; color:var(--ink-soft);" id="labelYearly">Yearly <span style="color:var(--mint);">(save 20%)</span></span>
+    </div>
+
+    <div class="price-grid">
+      <div class="card price-card reveal">
+        <h3 style="font-size:20px;">Free</h3>
+        <p class="plan-desc">For students just getting started with career planning.</p>
+        <div class="plan-price">$0<span>/mo</span></div>
+        <ul class="plan-features">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>1 AI-built resume</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>2 mock interviews / month</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Basic skill assessment</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Community learning resources</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost btn-block">Start Free</a>
+      </div>
+
+      <div class="card price-card featured reveal">
+        <span class="badge-pop">MOST POPULAR</span>
+        <h3 style="font-size:20px;">Pro</h3>
+        <p class="plan-desc">For job seekers actively applying and interviewing.</p>
+        <div class="plan-price price-pro">$19<span>/mo</span></div>
+        <ul class="plan-features">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Unlimited AI resumes &amp; ATS checks</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Unlimited mock interviews</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Full skill gap analysis</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Personalized learning path</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Priority job recommendations</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-block" style="background:#fff; color:var(--indigo);">Go Pro</a>
+      </div>
+
+      <div class="card price-card reveal">
+        <h3 style="font-size:20px;">Premium</h3>
+        <p class="plan-desc">For professionals who want dedicated human support.</p>
+        <div class="plan-price price-premium">$49<span>/mo</span></div>
+        <ul class="plan-features">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Everything in Pro</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>2 monthly 1:1 counselor sessions</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Internship &amp; placement guidance</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Dedicated job readiness dashboard</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Early access to new AI tools</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost btn-block">Choose Premium</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section-pad" style="background:var(--paper-alt);" id="faq">
+  <div class="wrap" style="max-width:860px;">
+    <div class="section-head center">
+      <span class="eyebrow">FAQ</span>
+      <h2>Frequently asked questions</h2>
+      <p>Everything you need to know before you get started.</p>
+    </div>
+
+    <div id="faqList">
+      <div class="faq-item open">
+        <button class="faq-q">Is SkillBridge AI really free to start? <span class="plus"></span></button>
+        <div class="faq-a"><p>Yes. Our Free plan includes an AI-built resume, two mock interviews a month, and a basic skill assessment — no credit card required. You can upgrade any time as your job search picks up.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How does the AI resume builder work? <span class="plus"></span></button>
+        <div class="faq-a"><p>You share your experience, education, and target role. Our AI structures it into a clean, ATS-friendly format and suggests stronger phrasing based on what recruiters in your field actually look for.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Are the mock interviews specific to my industry? <span class="plus"></span></button>
+        <div class="faq-a"><p>Yes. You choose your target role and industry, and the AI interviewer asks role-specific technical and behavioral questions, then scores your answers on clarity, structure, and confidence.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I cancel my subscription anytime? <span class="plus"></span></button>
+        <div class="faq-a"><p>Absolutely. Pro and Premium plans are billed monthly or yearly with no lock-in contracts. You can cancel from your account settings at any time and keep access until the end of your billing period.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is SkillBridge AI suitable for working professionals, not just students? <span class="plus"></span></button>
+        <div class="faq-a"><p>Yes. Many of our learners are working professionals upskilling for a promotion or switching industries entirely. Roadmaps adapt to your current experience level, not just entry-level assumptions.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How is my data protected? <span class="plus"></span></button>
+        <div class="faq-a"><p>All personal data is encrypted in transit and at rest. We never sell your information to third parties, and you can request full account deletion at any time from your privacy settings.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do you guarantee a job offer? <span class="plus"></span></button>
+        <div class="faq-a"><p>No platform can honestly guarantee a job offer, and we won't claim otherwise. What we guarantee is a measurable improvement in your resume quality, interview performance, and skill readiness.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I talk to a real career counselor? <span class="plus"></span></button>
+        <div class="faq-a"><p>Yes. Premium members get two 1:1 sessions a month with certified career counselors, and Pro members can book pay-per-session counseling whenever they need human input.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG PREVIEW ============ -->
+<section class="section-pad" id="blog">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">From the Blog</span>
+      <h2>Career advice worth your time</h2>
+      <p>Practical, no-fluff guidance on AI, resumes, interviews, and the modern job search.</p>
+    </div>
+    <div class="grid-3">
+      <a href="#" class="card blog-card reveal">
+        <div class="blog-thumb"><svg width="260" height="170" viewBox="0 0 260 170"><circle cx="60" cy="130" r="70" fill="rgba(255,255,255,0.15)"/><circle cx="220" cy="30" r="50" fill="rgba(255,255,255,0.12)"/></svg></div>
+        <div class="blog-body">
+          <span class="blog-tag">AI &amp; Careers</span>
+          <h3>How recruiters are actually using AI to screen candidates in 2026</h3>
+          <p>What's really happening behind the "AI screening" label — and how to work with it, not against it.</p>
+          <div class="blog-meta"><span>6 min read</span><span>•</span><span>Career Trends</span></div>
+        </div>
+      </a>
+      <a href="#" class="card blog-card reveal">
+        <div class="blog-thumb"><svg width="260" height="170" viewBox="0 0 260 170"><rect x="140" y="20" width="90" height="90" rx="20" fill="rgba(255,255,255,0.14)"/><circle cx="70" cy="120" r="40" fill="rgba(255,255,255,0.15)"/></svg></div>
+        <div class="blog-body">
+          <span class="blog-tag">Resumes</span>
+          <h3>7 resume mistakes that get you filtered out before a human ever sees it</h3>
+          <p>Small formatting and phrasing choices that quietly tank your ATS score — and how to fix each one.</p>
+          <div class="blog-meta"><span>5 min read</span><span>•</span><span>Resume Tips</span></div>
+        </div>
+      </a>
+      <a href="#" class="card blog-card reveal">
+        <div class="blog-thumb"><svg width="260" height="170" viewBox="0 0 260 170"><polygon points="130,20 230,150 30,150" fill="rgba(255,255,255,0.13)"/></svg></div>
+        <div class="blog-body">
+          <span class="blog-tag">Interview Prep</span>
+          <h3>The STAR method isn't enough — here's how to actually stand out</h3>
+          <p>A practical framework for turning ordinary work stories into memorable interview answers.</p>
+          <div class="blog-meta"><span>7 min read</span><span>•</span><span>Interview Skills</span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="wrap" style="padding-bottom:110px;">
+  <div class="cta-band reveal">
+    <h2>Start Building Your Dream Career Today</h2>
+    <p>Join thousands of students and professionals turning AI guidance into real offers.</p>
+    <a href="#contact" class="btn btn-primary">Join SkillBridge AI</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section-pad" style="background:var(--paper-alt);" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's talk about your career</h2>
+      <p>Questions about plans, partnerships, or campus programs? We usually reply within one business day.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="card reveal" style="padding:32px;">
+        <form>
+          <div class="form-field">
+            <label for="cf-name">Full name</label>
+            <input type="text" id="cf-name" placeholder="Jordan Lee">
+          </div>
+          <div class="form-field">
+            <label for="cf-email">Email address</label>
+            <input type="email" id="cf-email" placeholder="jordan@email.com">
+          </div>
+          <div class="form-field">
+            <label for="cf-topic">I'm reaching out about</label>
+            <select id="cf-topic">
+              <option>General question</option>
+              <option>Pricing &amp; plans</option>
+              <option>Campus partnership</option>
+              <option>Hiring partner inquiry</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="cf-msg">Message</label>
+            <textarea id="cf-msg" rows="4" placeholder="Tell us a bit about what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="contact-info-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4V4Zm0 0 8 9 8-9"/></svg></div>
+          <div><h4>Email</h4><p>hello@skillbridgeai.com</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .6 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.5 2.9.6a2 2 0 0 1 1.8 2Z"/></svg></div>
+          <div><h4>Phone</h4><p>+1 (415) 555-0198</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><h4>Office</h4><p>451 Market Street, Suite 700, San Francisco, CA 94105</p></div>
+        </div>
+
+        <div class="map-placeholder">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--violet-deep)" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Map preview — 451 Market Street, San Francisco, CA
+        </div>
+
+        <div class="social-row">
+          <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM3.5 8.75h3.9V21H3.5V8.75Zm6.6 0h3.74v1.68h.05c.52-.98 1.8-2 3.7-2 3.96 0 4.7 2.6 4.7 6v6.57h-3.9v-5.83c0-1.39-.03-3.18-1.94-3.18-1.94 0-2.24 1.51-2.24 3.08v5.93h-3.9V8.75Z"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.6a4 4 0 0 0 1.3 5.5c-.6 0-1.3-.2-1.8-.5v.1c0 2 1.4 3.6 3.3 4a4.2 4.2 0 0 1-1.8.1 4.1 4.1 0 0 0 3.9 2.9A8.3 8.3 0 0 1 2 18.4a11.6 11.6 0 0 0 6.3 1.9c7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.2Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.6-.5-5.3a3 3 0 0 0-2.1-2.1C18.7 4 12 4 12 4s-6.7 0-8.4.6A3 3 0 0 0 1.5 6.7C1 8.4 1 12 1 12s0 3.6.5 5.3a3 3 0 0 0 2.1 2.1C5.3 20 12 20 12 20s6.7 0 8.4-.6a3 3 0 0 0 2.1-2.1C23 15.6 23 12 23 12ZM9.75 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-logo">
+        <a href="#home" class="logo" style="color:#fff;"><span class="logo-mark"></span>SkillBridge AI</a>
+        <p>The AI-powered career platform helping students and professionals build resumes, practice interviews, and land the right job.</p>
+        <div class="newsletter-row">
+          <input type="email" placeholder="Your email address">
+          <button>Subscribe</button>
+        </div>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#stories">Success Stories</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">AI Resume Builder</a></li>
+          <li><a href="#services">Mock Interviews</a></li>
+          <li><a href="#services">Career Counseling</a></li>
+          <li><a href="#services">Skill Gap Analysis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Resources</h5>
+        <ul>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Careers at SkillBridge</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SkillBridge AI, Inc. All rights reserved.</span>
+      <span>San Francisco, CA · hello@skillbridgeai.com</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+  // Mobile menu
+  const burger = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Animated counters
+  const counters = document.querySelectorAll('.stat-num');
+  const countIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseInt(el.dataset.count, 10);
+        const duration = 1400;
+        const start = performance.now();
+        function tick(now){
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.floor(eased * target).toLocaleString();
+          if (p < 1) requestAnimationFrame(tick);
+          else el.textContent = target.toLocaleString();
+        }
+        requestAnimationFrame(tick);
+        countIO.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(c => countIO.observe(c));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    if(item.classList.contains('open')){ a.style.maxHeight = a.scrollHeight + 'px'; }
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(other => {
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Pricing toggle (visual — yearly shows discounted equivalent monthly price)
+  const toggle = document.getElementById('priceToggle');
+  const proPrice = document.querySelector('.price-pro');
+  const premiumPrice = document.querySelector('.price-premium');
+  let yearly = false;
+  toggle.addEventListener('click', () => {
+    yearly = !yearly;
+    toggle.classList.toggle('on', yearly);
+    document.getElementById('labelMonthly').style.color = yearly ? 'var(--ink-soft)' : 'var(--ink)';
+    document.getElementById('labelYearly').style.color = yearly ? 'var(--ink)' : 'var(--ink-soft)';
+    proPrice.innerHTML = yearly ? '$15<span>/mo</span>' : '$19<span>/mo</span>';
+    premiumPrice.innerHTML = yearly ? '$39<span>/mo</span>' : '$49<span>/mo</span>';
+  });
+
+  // Back to top
+  const backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    backTop.classList.toggle('show', window.scrollY > 600);
+  });
+  backTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+  // Contact form (front-end only)
+  document.querySelector('#contact form').addEventListener('submit', function(e){
+    e.preventDefault();
+    const btn = this.querySelector('button[type="submit"]');
+    const original = btn.textContent;
+    btn.textContent = 'Message Sent ✓';
+    btn.style.background = 'linear-gradient(135deg,#22C596,#3B6EF5)';
+    setTimeout(() => { btn.textContent = original; this.reset(); }, 2200);
+  });
+</script>
+</body>
+</html>
